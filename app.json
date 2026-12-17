@@ -1,0 +1,15 @@
+{
+  "plugins": [
+    "expo-router",
+    "expo-sqlite",
+    "expo-secure-store"
+  ],
+  "extra": {
+    "router": {
+      "origin": false
+    },
+    "eas": {
+      "projectId": "cdda1ecf-fb8a-464d-9eab-b1c4d46b8492"
+    }
+  }
+}

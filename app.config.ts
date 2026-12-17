@@ -45,7 +45,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   extra: {
     eas: {
-      projectId: '00000000-0000-0000-0000-000000000000',
+      projectId: 'cdda1ecf-fb8a-464d-9eab-b1c4d46b8492',
     },
   },
 });
